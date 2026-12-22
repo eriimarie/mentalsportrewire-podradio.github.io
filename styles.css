@@ -150,6 +150,10 @@ h1, h2, h3, p { margin-top: 0; }
   border-bottom: 1px solid var(--line);
 }
 
+.schedule-row { transition: background-color .2s ease; }
+.schedule-row:hover { background: #101a31; }
+.schedule-link:focus-visible { outline: 2px solid var(--neon); outline-offset: -2px; }
+
 .show-time { color: var(--ink); font: 15px var(--mono); }
 .show-time small { color: #7d8ba7; font-size: 9px; }
 .schedule-marker { width: 6px; height: 6px; border-radius: 50%; background: #42506c; }
@@ -260,3 +264,4 @@ h1, h2, h3, p { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
