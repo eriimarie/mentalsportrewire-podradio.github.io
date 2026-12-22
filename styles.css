@@ -127,6 +127,8 @@ h1, h2, h3, p { margin-top: 0; }
 .listen-note strong { color: var(--ink); font-weight: 500; }
 .signal-icon { color: var(--neon); }
 .listen-divider { margin: 0 2px; color: #52617e; }
+.spotify-full-playlist { color: var(--neon); }
+.spotify-full-playlist:hover { text-decoration: underline; }
 
 .schedule-section {
   background: #0a1021;
