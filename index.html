@@ -21,6 +21,7 @@
       >
       <nav class="main-nav" aria-label="Main navigation">
         <a href="#listen">Listen</a>
+        <a href="#featured">Featured</a>
         <a href="#schedule">Show schedule</a>
         <a href="#about">About</a>
       </nav>
@@ -67,6 +68,158 @@
         </div>
       </section>
 
+      <section class="featured-section section-wrap" id="featured">
+        <div class="section-topline">
+          <div class="section-heading">
+            <p class="eyebrow">On the mic</p>
+            <h2>Featured shows &amp; channels<span class="accent">.</span></h2>
+          </div>
+          <p class="section-aside">
+            Stories and voices from<br />across the world of sports.
+          </p>
+        </div>
+        <div class="featured-browser">
+          <div
+            class="featured-tabs"
+            role="tablist"
+            aria-label="Choose a featured show or channel"
+            aria-orientation="vertical"
+          >
+            <button
+              class="featured-tab"
+              id="tab-rss"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-rss"
+              tabindex="0"
+            >
+              <span class="featured-tab-name">MentalSportRewire</span>
+              <span class="featured-tab-source">RSS.com</span>
+            </button>
+            <button
+              class="featured-tab"
+              id="tab-iheart"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-iheart"
+              tabindex="-1"
+            >
+              <span class="featured-tab-name">Women’s Sports News</span>
+              <span class="featured-tab-source">iHeart</span>
+            </button>
+            <button
+              class="featured-tab"
+              id="tab-spotify"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-spotify"
+              tabindex="-1"
+            >
+              <span class="featured-tab-name">Girl Woman Athlete</span>
+              <span class="featured-tab-source">Spotify</span>
+            </button>
+            <button
+              class="featured-tab"
+              id="tab-world-athletics"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-world-athletics"
+              tabindex="-1"
+            >
+              <span class="featured-tab-name">World Athletics</span>
+              <span class="featured-tab-source">YouTube</span>
+            </button>
+          </div>
+          <div class="featured-panels">
+            <section
+              class="featured-panel"
+              id="panel-rss"
+              role="tabpanel"
+              aria-labelledby="tab-rss"
+              tabindex="0"
+            >
+              <span class="featured-source">MENTALSPORTREWIRE · RSS.COM</span>
+              <h3>Episode 1: The Bluesprint — From the Court to the Studio</h3>
+              <p>Coming soon on RSS.com.</p>
+              <a
+                class="featured-listen"
+                href="https://rss.com/podcasts/episode-1-the-bluesprint-from-the-court-to-the-studio/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Listen to the episode <span aria-hidden="true">↗</span>
+              </a>
+            </section>
+            <section
+              class="featured-panel"
+              id="panel-iheart"
+              role="tabpanel"
+              aria-labelledby="tab-iheart"
+              tabindex="0"
+              hidden
+            >
+              <span class="featured-source">WOMEN'S SPORTS NEWS · iHEART</span>
+              <h3>Women’s Sports News from iHeartRadio</h3>
+              <p>Catch the latest women’s sports news and stories.</p>
+              <a
+                class="featured-listen"
+                href="https://www.iheart.com/podcast/1119-womens-sports-news-from-i-183691189/now-playing/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Play the latest episode <span aria-hidden="true">↗</span>
+              </a>
+            </section>
+            <section
+              class="featured-panel"
+              id="panel-spotify"
+              role="tabpanel"
+              aria-labelledby="tab-spotify"
+              tabindex="0"
+              hidden
+            >
+              <span class="featured-source"
+                >GIRL WOMAN ATHLETE PODCAST BY SOPHIA WHITE</span
+              >
+              <h3>Podcast Girl Woman Athlete</h3>
+              <p>Listen to the show on Spotify.</p>
+              <a
+                class="featured-listen"
+                href="https://open.spotify.com/show/1kOuFphUEA1E8Ykb0GqBIW"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Play the latest episode <span aria-hidden="true">↗</span>
+              </a>
+            </section>
+            <section
+              class="featured-panel"
+              id="panel-world-athletics"
+              role="tabpanel"
+              aria-labelledby="tab-world-athletics"
+              tabindex="0"
+              hidden
+            >
+              <span class="featured-source">WORLD ATHLETICS · YOUTUBE</span>
+              <h3>World Athletics</h3>
+              <p>Live streams and event coverage when available.</p>
+              <a
+                class="featured-listen"
+                href="https://www.youtube.com/@WorldAthletics"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Visit the YouTube channel <span aria-hidden="true">↗</span>
+              </a>
+            </section>
+          </div>
+        </div>
+      </section>
+
       <section class="schedule-section" id="schedule">
         <div class="section-wrap">
           <div class="section-topline">
@@ -79,16 +232,6 @@
             </p>
           </div>
           <div class="schedule-list">
-            <article class="schedule-row">
-              <span class="show-time">09:00 <small>PM</small></span>
-              <span class="schedule-marker"></span>
-              <div class="show-detail">
-                <h3>CHRISTMAS SPECIAL</h3>
-                <p>12/24/2026 - Don't miss out!</p>
-              </div>
-              <span class="show-host">All Your Favorite Artists</span>
-              <span class="show-tag">NIGHT TIME</span>
-            </article>
             <a
               class="schedule-row current-show schedule-link"
               href="https://open.spotify.com/playlist/4C6BDvP27GXzMuH9YKBukO?si=u6WQrb7VR_qYcnM-ZasqUA"
@@ -96,36 +239,63 @@
               rel="noopener noreferrer"
               aria-label="Listen to Christmas/Remix/80s Techno Club on Spotify (opens in a new tab)"
             >
-              <span class="show-time">5:28 <small>PM</small></span>
+              <time class="show-time" datetime="2026-12-21T17:28"
+                >05:28 <small>PM</small></time
+              >
               <span class="schedule-marker"></span>
               <div class="show-detail">
                 <h3>Christmas/Remix/80s Techno Club</h3>
-                <p>12/21/2026 - 80S/Remix/Techno</p>
-              </div>
-              <span class="show-host">All Your Favorite Artists</span>
-              <span class="show-tag"> ON NOW </span>
-            </a>
-            <article class="schedule-row">
-              <span class="show-time"> 04:00 <small>PM</small></span>
-              <span class="schedule-marker"></span>
-              <div class="show-detail">
-                <h3>Happy NEW YEAR- CHRISTIAN MUSIC MARATHON</h3>
                 <p>
-                  1/1/2027 - Welcome the new year with uplifting christian
-                  music.
+                  <time datetime="2026-12-21">December 21, 2026</time> · 80s /
+                  Remix / Techno
                 </p>
               </div>
               <span class="show-host">All Your Favorite Artists</span>
-              <span class="show-tag"> LATE NIGHT </span>
-            </article>
+              <span class="show-tag">ON NOW</span>
+            </a>
             <article class="schedule-row">
-              <span class="show-time">08:00 <small>PM</small></span>
+              <time class="show-time" datetime="2026-12-24T21:00"
+                >09:00 <small>PM</small></time
+              >
               <span class="schedule-marker"></span>
               <div class="show-detail">
-                <h3>Remix of Your Favorite Sport FIFA </h3>
-                <p>1/15/2027 -Soccer - All about FIFA </p>
+                <h3>Christmas Special</h3>
+                <p>
+                  <time datetime="2026-12-24">December 24, 2026</time> · Don't
+                  miss out!
+                </p>
               </div>
-              <span class="show-host">All Your favorite Artists</span>
+              <span class="show-host">All Your Favorite Artists</span>
+              <span class="show-tag">NIGHT TIME</span>
+            </article>
+            <article class="schedule-row">
+              <time class="show-time" datetime="2027-01-01T16:00"
+                >04:00 <small>PM</small></time
+              >
+              <span class="schedule-marker"></span>
+              <div class="show-detail">
+                <h3>Happy New Year — Christian Music Marathon</h3>
+                <p>
+                  <time datetime="2027-01-01">January 1, 2027</time> · Uplifting
+                  Christian music
+                </p>
+              </div>
+              <span class="show-host">All Your Favorite Artists</span>
+              <span class="show-tag">LATE NIGHT</span>
+            </article>
+            <article class="schedule-row">
+              <time class="show-time" datetime="2027-01-15T20:00"
+                >08:00 <small>PM</small></time
+              >
+              <span class="schedule-marker"></span>
+              <div class="show-detail">
+                <h3>All Your Favorite FIFA Songs</h3>
+                <p>
+                  <time datetime="2027-01-15">January 15, 2027</time> ·
+                  Soccer-themed remixes and marathons
+                </p>
+              </div>
+              <span class="show-host">All Your Favorite Artists</span>
               <span class="show-tag">LATE NIGHT</span>
             </article>
           </div>
@@ -177,10 +347,55 @@
       >
       <p>Independent Station with Spotify. Connected by sound.</p>
       <div class="footer-links">
-        <a href="#schedule">Show schedule</a><a href="#about">About</a
-        ><a href="mailto:mentalsportrewire@outlook.com">Say hello</a>
+        <a href="#schedule">Show schedule</a><a href="#about">About</a>
+        <a
+          href="https://rss.com/podcasts/episode-1-the-bluesprint-from-the-court-to-the-studio/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >MentalSportRewire</a
+        >
+        <a href="mailto:mentalsportrewire@outlook.com">Say hello</a>
       </div>
       <span class="copyright">© 2026 MENTAL SPORT REWIRE</span>
     </footer>
+    <script>
+      const featuredTabs = Array.from(
+        document.querySelectorAll(".featured-tab"),
+      );
+
+      function activateFeaturedTab(selectedTab) {
+        featuredTabs.forEach((tab) => {
+          const isSelected = tab === selectedTab;
+          tab.setAttribute("aria-selected", String(isSelected));
+          tab.tabIndex = isSelected ? 0 : -1;
+          document.getElementById(tab.getAttribute("aria-controls")).hidden =
+            !isSelected;
+        });
+      }
+
+      featuredTabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => activateFeaturedTab(tab));
+        tab.addEventListener("keydown", (event) => {
+          let nextIndex;
+          if (event.key === "ArrowDown") {
+            nextIndex = (index + 1) % featuredTabs.length;
+          } else if (event.key === "ArrowUp") {
+            nextIndex = (index - 1 + featuredTabs.length) % featuredTabs.length;
+          } else if (event.key === "Home") {
+            nextIndex = 0;
+          } else if (event.key === "End") {
+            nextIndex = featuredTabs.length - 1;
+          } else {
+            return;
+          }
+
+          event.preventDefault();
+          const nextTab = featuredTabs[nextIndex];
+          activateFeaturedTab(nextTab);
+          nextTab.focus();
+        });
+      });
+    </script>
   </body>
 </html>
+
