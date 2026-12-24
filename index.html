@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070b18" />
+    <meta
+      name="description"
+      content="Listen to Mental Sport Rewire, browse the show schedule, and learn about the station."
+    />
+    <title>Mental Sport Rewire</title>
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#listen" aria-label="Mental Sport Rewire home"
+        >Mental Sport Rewire</a
+      >
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#listen">Listen</a>
+        <a href="#featured">Featured</a>
+        <a href="#schedule">Show schedule</a>
+        <a href="#visitors">Visitors</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="visitor-chip" href="#visitors" aria-label="View visitor activity">
+        <span class="visitor-chip-dot" aria-hidden="true"></span>
+        <span><strong id="header-visitor-count">—</strong> visits</span>
+      </a>
+    </header>
+
+    <main id="main">
+      <section class="now-playing section-wrap" id="listen">
+        <div class="section-heading">
+          <p class="eyebrow">Tomorrow · December 24, 2026</p>
+          <h2>Christmas Special<span class="accent">.</span></h2>
+        </div>
+        <div class="playing-card">
+          <iframe
+            class="spotify-embed"
+            title="Christmas Special playlist on Spotify"
+            src="https://open.spotify.com/embed/playlist/5zDzYVoQTeDY4BUe0INNS4?utm_source=generator&amp;si=99e11b02ce964b5b"
+            width="100%"
+            height="352"
+            frameborder="0"
+            allowfullscreen
+            allow="
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              fullscreen;
+              picture-in-picture;
+            "
+            loading="lazy"
+          ></iframe>
+        </div>
+        <div class="listen-note">
+          <span class="signal-icon" aria-hidden="true">◉</span> Play the
+          <strong>Christmas Special playlist</strong> in Spotify's embedded
+          player <span class="listen-divider">/</span>
+          <span>Only the first 100 tracks may appear here.</span>
+          <a
+            class="spotify-full-playlist"
+            href="https://open.spotify.com/playlist/5zDzYVoQTeDY4BUe0INNS4"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open full playlist on Spotify <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="featured-section section-wrap" id="featured">
+        <div class="section-topline">
+          <div class="section-heading">
+            <p class="eyebrow">On the mic</p>
+            <h2>Featured shows &amp; channels<span class="accent">.</span></h2>
+          </div>
+          <p class="section-aside">
+            Stories and voices from<br />across the world of sports.
+          </p>
+        </div>
+        <div class="featured-browser">
+          <div
+            class="featured-tabs"
+            role="tablist"
+            aria-label="Choose a featured show or channel"
+            aria-orientation="vertical"
+          >
+            <button
+              class="featured-tab"
+              id="tab-rss"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-rss"
+              tabindex="0"
+            >
+              <span class="featured-tab-name">MentalSportRewire</span>
+              <span class="featured-tab-source">RSS.com</span>
+            </button>
+            <button
+              class="featured-tab"
+              id="tab-iheart"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-iheart"
+              tabindex="-1"
+            >
+              <span class="featured-tab-name">Women’s Sports News</span>
+              <span class="featured-tab-source">iHeart</span>
+            </button>
+            <button
+              class="featured-tab"
+              id="tab-spotify"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-spotify"
+              tabindex="-1"
+            >
+              <span class="featured-tab-name">Girl Woman Athlete</span>
+              <span class="featured-tab-source">Spotify</span>
+            </button>
+            <button
+              class="featured-tab"
+              id="tab-world-athletics"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-world-athletics"
+              tabindex="-1"
+            >
+              <span class="featured-tab-name">World Athletics</span>
+              <span class="featured-tab-source">YouTube</span>
+            </button>
+          </div>
+          <div class="featured-panels">
+            <section
+              class="featured-panel"
+              id="panel-rss"
+              role="tabpanel"
+              aria-labelledby="tab-rss"
+              tabindex="0"
+            >
+              <span class="featured-source">MENTALSPORTREWIRE · RSS.COM</span>
+              <h3>Episode 1: The Bluesprint — From the Court to the Studio</h3>
+              <p>Coming soon on RSS.com.</p>
+              <a
+                class="featured-listen"
+                href="https://rss.com/podcasts/episode-1-the-bluesprint-from-the-court-to-the-studio/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Listen to the episode <span aria-hidden="true">↗</span>
+              </a>
+            </section>
+            <section
+              class="featured-panel"
+              id="panel-iheart"
+              role="tabpanel"
+              aria-labelledby="tab-iheart"
+              tabindex="0"
+              hidden
+            >
+              <span class="featured-source">WOMEN'S SPORTS NEWS · iHEART</span>
+              <h3>Women’s Sports News from iHeartRadio</h3>
+              <p>Catch the latest women’s sports news and stories.</p>
+              <a
+                class="featured-listen"
+                href="https://www.iheart.com/podcast/1119-womens-sports-news-from-i-183691189/now-playing/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Play the latest episode <span aria-hidden="true">↗</span>
+              </a>
+            </section>
+            <section
+              class="featured-panel"
+              id="panel-spotify"
+              role="tabpanel"
+              aria-labelledby="tab-spotify"
+              tabindex="0"
+              hidden
+            >
+              <span class="featured-source"
+                >GIRL WOMAN ATHLETE PODCAST BY SOPHIA WHITE</span
+              >
+              <h3>Podcast Girl Woman Athlete</h3>
+              <p>Listen to the show on Spotify.</p>
+              <a
+                class="featured-listen"
+                href="https://open.spotify.com/show/1kOuFphUEA1E8Ykb0GqBIW"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Play the latest episode <span aria-hidden="true">↗</span>
+              </a>
+            </section>
+            <section
+              class="featured-panel"
+              id="panel-world-athletics"
+              role="tabpanel"
+              aria-labelledby="tab-world-athletics"
+              tabindex="0"
+              hidden
+            >
+              <span class="featured-source">WORLD ATHLETICS · YOUTUBE</span>
+              <h3>World Athletics</h3>
+              <p>Live streams and event coverage when available.</p>
+              <a
+                class="featured-listen"
+                href="https://www.youtube.com/@WorldAthletics"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Visit the YouTube channel <span aria-hidden="true">↗</span>
+              </a>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="schedule-section" id="schedule">
+        <div class="section-wrap">
+          <div class="section-topline">
+            <div class="section-heading">
+              <p class="eyebrow">Stay a while</p>
+              <h2>On the schedule<span class="accent">.</span></h2>
+            </div>
+            <p class="section-aside">
+              A little something for<br />every part of your day.
+            </p>
+          </div>
+          <div class="schedule-list">
+            <a
+              class="schedule-row schedule-link"
+              href="https://open.spotify.com/playlist/4C6BDvP27GXzMuH9YKBukO?si=h_0X4qZ3Sf2s51JlOxMOUw"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Listen to Christmas/Remix/80s Techno Club on Spotify (opens in a new tab)"
+            >
+              <time class="show-time" datetime="2026-12-21T17:28"
+                >05:28 <small>PM</small></time
+              >
+              <span class="schedule-marker"></span>
+              <div class="show-detail">
+                <h3>Christmas/Remix/80s Techno Club</h3>
+                <p>
+                  <time datetime="2026-12-21">December 21, 2026</time> · 80s /
+                  Remix / Techno
+                </p>
+              </div>
+              <span class="show-host">All Your Favorite Artists</span>
+              <span class="show-tag">PAST SHOW</span>
+            </a>
+            <a
+              class="schedule-row featured-show schedule-link"
+              href="https://open.spotify.com/playlist/5zDzYVoQTeDY4BUe0INNS4?si=1GMt2xhHRYqrIrIi3vJlBQ"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Listen to the Christmas Special playlist on Spotify (opens in a new tab)"
+            >
+              <time class="show-time" datetime="2026-12-24T09:00"
+                >09:00 <small>AM</small></time
+              >
+              <span class="schedule-marker"></span>
+              <div class="show-detail">
+                <h3>Christmas Special</h3>
+                <p>
+                  <time datetime="2026-12-24">December 24, 2026</time> · Don't
+                  miss out!
+                </p>
+              </div>
+              <span class="show-host">All Your Favorite Artists</span>
+              <span class="show-tag">FEATURED</span>
+            </a>
+            <article class="schedule-row">
+              <time class="show-time" datetime="2027-01-01T16:00"
+                >04:00 <small>PM</small></time
+              >
+              <span class="schedule-marker"></span>
+              <div class="show-detail">
+                <h3>Happy New Year — Christian Music Marathon</h3>
+                <p>
+                  <time datetime="2027-01-01">January 1, 2027</time> · Uplifting
+                  Christian music
+                </p>
+              </div>
+              <span class="show-host">All Your Favorite Artists</span>
+              <span class="show-tag">LATE NIGHT</span>
+            </article>
+            <article class="schedule-row">
+              <time class="show-time" datetime="2027-01-15T20:00"
+                >08:00 <small>PM</small></time
+              >
+              <span class="schedule-marker"></span>
+              <div class="show-detail">
+                <h3>All Your Favorite FIFA Songs</h3>
+                <p>
+                  <time datetime="2027-01-15">January 15, 2027</time> ·
+                  Soccer-themed remixes and marathons
+                </p>
+              </div>
+              <span class="show-host">All Your Favorite Artists</span>
+              <span class="show-tag">LATE NIGHT</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="visitor-section section-wrap" id="visitors">
+        <div class="visitor-copy">
+          <p class="eyebrow">Browser activity</p>
+          <h2>People are tuning in<span class="accent">.</span></h2>
+          <p>
+            This privacy-friendly counter uses your browser only. It does not
+            collect names, locations, or personal information.
+          </p>
+        </div>
+        <div class="visitor-stats" aria-live="polite">
+          <div class="visitor-stat">
+            <strong id="visitor-total">—</strong>
+            <span>Total visits</span>
+          </div>
+          <div class="visitor-stat">
+            <strong id="visitor-today">—</strong>
+            <span>Visits today</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="about-copy">
+          <p class="eyebrow">About us</p>
+          <h2>
+            Mental Sport<br />Rewire
+            <svg
+              class="spotify-title-mark"
+              viewBox="0 0 24 24"
+              role="img"
+              aria-label="Spotify"
+            >
+              <circle cx="12" cy="12" r="12" fill="#1ed760"></circle>
+              <path
+                d="M5.2 8.8c4.3-1.3 9.8-.9 13.6 1.2M6.1 12c3.7-1.1 8.2-.7 11.3 1.1M7 15.1c3-.8 6.3-.5 8.8 1"
+                fill="none"
+                stroke="#072719"
+                stroke-linecap="round"
+                stroke-width="1.5"
+              ></path>
+            </svg>
+          </h2>
+          <p>
+            Mental Sport Rewire is still running from NJ and hasn’t returned to
+            the main feed yet, but don’t worry—we’ve got a Spotify radio station
+            ready for you. Tune in and enjoy some music; we could all use a
+            little right now. Plus, the station features sport‑inspired tracks
+            to keep you moving at the gym.
+          </p>
+          <a class="button button-outline" href="#listen"
+            >Come hang out <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <p class="about-side-note">GOOD SOUND<br />TRAVELS FAR.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a
+        class="brand footer-brand"
+        href="#listen"
+        aria-label="Mental Sport Rewire home"
+        >Mental Sport Rewire</a
+      >
+      <p>Independent Station with Spotify. Connected by sound.</p>
+      <div class="footer-links">
+        <a href="#schedule">Show schedule</a>
+        <a href="#visitors">Visitors</a>
+        <a href="#about">About</a>
+        <a
+          href="https://rss.com/podcasts/episode-1-the-bluesprint-from-the-court-to-the-studio/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >MentalSportRewire</a
+        >
+        <a href="mailto:mentalsportrewire@outlook.com">Say hello</a>
+      </div>
+      <span class="copyright">© 2026 MENTAL SPORT REWIRE</span>
+    </footer>
+    <script>
+      const featuredTabs = Array.from(
+        document.querySelectorAll(".featured-tab"),
+      );
+
+      function activateFeaturedTab(selectedTab) {
+        featuredTabs.forEach((tab) => {
+          const isSelected = tab === selectedTab;
+          tab.setAttribute("aria-selected", String(isSelected));
+          tab.tabIndex = isSelected ? 0 : -1;
+          document.getElementById(tab.getAttribute("aria-controls")).hidden =
+            !isSelected;
+        });
+      }
+
+      featuredTabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => activateFeaturedTab(tab));
+        tab.addEventListener("keydown", (event) => {
+          let nextIndex;
+          if (event.key === "ArrowDown") {
+            nextIndex = (index + 1) % featuredTabs.length;
+          } else if (event.key === "ArrowUp") {
+            nextIndex = (index - 1 + featuredTabs.length) % featuredTabs.length;
+          } else if (event.key === "Home") {
+            nextIndex = 0;
+          } else if (event.key === "End") {
+            nextIndex = featuredTabs.length - 1;
+          } else {
+            return;
+          }
+
+          event.preventDefault();
+          const nextTab = featuredTabs[nextIndex];
+          activateFeaturedTab(nextTab);
+          nextTab.focus();
+        });
+      });
+
+      const visitorCounter = {
+        storageKey: "msr-radio-visitor-stats",
+        sessionKey: "msr-radio-counted-session",
+        today: new Date().toLocaleDateString("en-CA"),
+      };
+
+      function readLocalVisitorStats() {
+        try {
+          return (
+            JSON.parse(localStorage.getItem(visitorCounter.storageKey)) || {}
+          );
+        } catch {
+          return {};
+        }
+      }
+
+      function saveLocalVisitorStats(stats) {
+        try {
+          localStorage.setItem(
+            visitorCounter.storageKey,
+            JSON.stringify(stats),
+          );
+        } catch {
+          // The counter still works for the current page if storage is blocked.
+        }
+      }
+
+      function updateLocalVisitorStats() {
+        const stats = readLocalVisitorStats();
+        const isNewSession =
+          sessionStorage.getItem(visitorCounter.sessionKey) !== "counted";
+        const visitsToday =
+          stats.date === visitorCounter.today ? stats.today || 0 : 0;
+
+        if (isNewSession) {
+          stats.total = (stats.total || 0) + 1;
+          stats.today = visitsToday + 1;
+          stats.date = visitorCounter.today;
+          try {
+            sessionStorage.setItem(visitorCounter.sessionKey, "counted");
+          } catch {
+            // Counting can continue with the current page session unavailable.
+          }
+          saveLocalVisitorStats(stats);
+        } else {
+          stats.today = visitsToday;
+          stats.date = visitorCounter.today;
+        }
+
+        document.getElementById("visitor-today").textContent =
+          String(stats.today || 0);
+        document.getElementById("header-visitor-count").textContent =
+          String(stats.total || 0);
+        document.getElementById("visitor-total").textContent =
+          String(stats.total || 0);
+      }
+
+      updateLocalVisitorStats();
+    </script>
+  </body>
+</html>
