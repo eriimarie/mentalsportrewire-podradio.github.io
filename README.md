@@ -12,5 +12,5 @@ Techo Remix 12/21: https://open.spotify.com/playlist/4C6BDvP27GXzMuH9YKBukO?si=6
 
 Website will be down around 11pm - 2am  Eastern Standing Time  We are sorry! 
 
-I hope you enjoy our specials and I hope keep follow visiting and loving the music
-If you have any concern or request for music please email us! 
+I hope you enjoy music and keep visiting us! 
+If you have any concerns or request for music please email us! 
