@@ -10,7 +10,7 @@ If the website doesn't work is because of maintenance, sorry I got you!
 Christmas Special 12/25: https://open.spotify.com/playlist/5zDzYVoQTeDY4BUe0INNS4?si=pIb_ZEZkQRW0tBo0-91U7Q
 Techo Remix 12/21: https://open.spotify.com/playlist/4C6BDvP27GXzMuH9YKBukO?si=66AizDwbSzO9j0PbCJBprQ 
 
-Website will be down around 11pm - 2am  Eastern Standing Time  We are sorry! 
+Website will be down around 2am -6am  Eastern Standing Time  We are sorry! 
 
 I hope you enjoy music and keep visiting us! 
 If you have any concerns or request for music please email us! 
